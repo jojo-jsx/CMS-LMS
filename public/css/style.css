@@ -1,0 +1,60 @@
+@import url("https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600&family=Sora:wght@600&display=swap");
+
+:root {
+  /* ---------- Fonts ---------- */
+  --font-heading: "Sora", sans-serif;
+  --font-body: "Plus Jakarta Sans", sans-serif;
+
+  /* ---------- Brand colours ---------- */
+  --primary: #2557c8;          /* buttons, links, focus */
+  --primary-dark: #1d46a3;     /* button hover */
+  --primary-light: #e8effc;    /* soft blue backgrounds */
+  --accent: #0d9488;           /* teal: rate chips, ticks */
+
+  /* ---------- Neutral colours ---------- */
+  --bg: #f8fafc;               /* page background */
+  --card: #ffffff;             /* cards, forms, tables */
+  --border: #e2e8f0;           /* lines around cards and inputs */
+  --text: #1e293b;             /* normal text */
+  --text-muted: #64748b;       /* hints, labels, small print */
+  --heading: #0f172a;          /* headings */
+
+  /* ---------- Status colours (the same meaning on every page) ---------- */
+  --amber: #b45309;   --amber-bg: #fffbeb;   /* Pending Review, Approved (not active) */
+  --blue: #1d4ed8;    --blue-bg: #eff6ff;    /* Needs Information */
+  --green: #047857;   --green-bg: #ecfdf5;   /* Approved, Active, Paid */
+  --red: #be123c;     --red-bg: #fff1f2;     /* Rejected, Overdue */
+  --grey: #475569;    --grey-bg: #f1f5f9;    /* Closed, Pending */
+
+  /* ---------- Spacing (steps of 4px) ---------- */
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 20px;
+  --space-6: 24px;
+  --space-8: 32px;
+
+  /* ---------- Rounded corners ---------- */
+  --radius-sm: 12px;           /* buttons, inputs */
+  --radius-lg: 16px;           /* cards, panels */
+  --radius-full: 999px;        /* badges */
+
+  /* ---------- Shadows ---------- */
+  --shadow-card: 0 1px 3px rgba(15, 23, 42, 0.08);
+  --shadow-lift: 0 8px 24px rgba(15, 23, 42, 0.12);
+
+  /* ---------- Page width ---------- */
+  --container: 1152px;
+}
+
+/* THE ABOVE ARE THE CUSTOM STYLES SO YOU DONT NEED TO USE THE PLAIN COLORS, OR SPACING
+SCAN THROUGH OR COPY AND PASTE IN YOUR AI SO IT WILL FOLLOW IT STRICTLY .....
+YOU CAN START STYLING FROM HERE THAT IS ASFTER THE UNIVERSAL STYLE I DID BELOW 
+THANKS FOR YOUR CO-OPERATION */
+
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
