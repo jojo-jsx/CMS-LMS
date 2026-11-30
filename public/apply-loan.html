@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Apply for a loan with LoanFlow.">
+  <title>Apply for a loan | LoanFlow</title>
+  <link rel="stylesheet" href="/css/style.css">
+</head>
+<body class="portal-page borrower-portal">
+  <header class="apply-topbar">
+    <a class="brand" href="/portal.html" aria-label="Back to LoanFlow dashboard">
+      <span class="brand-mark" aria-hidden="true">
+        <svg viewBox="0 0 24 24"><path d="M6.5 12.5 11 17l6.5-9"/><path d="M4 20h16"/></svg>
+      </span>
+      <span>Loan<span>Flow</span></span>
+    </a>
+    <a class="apply-back-link" href="/portal.html">← Back to dashboard</a>
+  </header>
+
+  <main class="apply-main">
+    <a class="apply-back-mobile" href="/portal.html">← Dashboard</a>
+    <div class="apply-heading">
+      <span class="portal-kicker">LOAN APPLICATION</span>
+      <h1>What do you need?</h1>
+      <p>Tell us a little about the loan you’re looking for.</p>
+      <p class="apply-privacy-note">Demo form only. Do not enter real personal information; details are not submitted or saved.</p>
+    </div>
+    <form class="apply-form" id="apply-form">
+      <fieldset class="apply-fieldset">
+        <legend>Personal details</legend>
+        <div class="apply-field-grid">
+          <label>Full legal name<input type="text" name="full-name" autocomplete="name" required></label>
+          <label>Date of birth<input type="date" name="date-of-birth" autocomplete="bday" required></label>
+          <label>Email address<input type="email" name="email" autocomplete="email" required></label>
+          <label>Phone number<input type="tel" name="phone" autocomplete="tel" required></label>
+          <label>NIN (11 digits)<input type="text" name="nin" inputmode="numeric" pattern="[0-9]{11}" minlength="11" maxlength="11" autocomplete="off" aria-describedby="nin-help" required><small id="nin-help" class="field-help">Enter your 11-digit National Identification Number.</small></label>
+          <label>Residential address<input type="text" name="address" autocomplete="street-address" required></label>
+          <label>State<input type="text" name="state" autocomplete="address-level1" required></label>
+          <label>Local Government Area<input type="text" name="lga" required></label>
+        </div>
+      </fieldset>
+
+      <fieldset class="apply-fieldset">
+        <legend>Loan details</legend>
+        <div class="apply-field-grid">
+          <label>Loan type
+            <select name="loan-type" required>
+              <option value="" selected disabled>Select a loan type</option>
+              <option>Personal loan</option>
+              <option>Auto loan</option>
+              <option>Home loan</option>
+              <option>Small business loan</option>
+              <option>Student loan</option>
+            </select>
+          </label>
+          <label>Amount requested
+            <span class="currency-input"><span>₦</span><input type="number" name="amount" min="1" step="100" placeholder="500,000" required></span>
+          </label>
+          <label>Employment status
+            <select name="employment-status" required>
+              <option value="" selected disabled>Select your status</option>
+              <option>Employed</option>
+              <option>Self-employed</option>
+              <option>Student</option>
+              <option>Unemployed</option>
+              <option>Retired</option>
+            </select>
+          </label>
+          <label>Monthly income or allowance
+            <span class="currency-input"><span>₦</span><input type="number" name="monthly-income" min="0" step="100" placeholder="150,000" required></span>
+          </label>
+          <label>Employer or school (if applicable)<input type="text" name="employer-or-school" autocomplete="organization"></label>
+          <label>Loan purpose
+            <textarea name="purpose" rows="4" placeholder="Briefly describe how you plan to use the loan" required></textarea>
+          </label>
+        </div>
+      </fieldset>
+
+      <label class="apply-consent"><input type="checkbox" required><span>I confirm that the information provided is accurate and consent to its use for this demo application.</span></label>
+      <button class="button auth-submit" type="submit">Continue application <span aria-hidden="true">→</span></button>
+      <p class="apply-notice" id="apply-notice" role="status" hidden>This is a demo form. Your application hasn’t been submitted.</p>
+    </form>
+  </main>
+  <script src="/js/main.js" defer></script>
+</body>
+</html>

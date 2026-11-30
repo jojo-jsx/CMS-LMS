@@ -3,16 +3,224 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Loan Management System</title>
-
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <meta name="description" content="LoanFlow makes loan origination, approvals, and portfolio management simple.">
+  <title>LoanFlow | Smarter loan management</title>
   <link rel="stylesheet" href="/css/style.css">
 </head>
 <body>
+  <header class="site-header" id="top">
+    <div class="container nav-wrap">
+      <a class="brand" href="#top" aria-label="LoanFlow home">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 24 24"><path d="M6.5 12.5 11 17l6.5-9"/><path d="M4 20h16"/></svg>
+        </span>
+        <span>Loan<span>Flow</span></span>
+      </a>
 
-<p>This is a simple paragraph to test the font styles.</p>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="main-nav" aria-label="Open navigation">
+        <span></span><span></span><span></span>
+      </button>
 
-    <script src="/js/main.js" defer></script>
+      <nav class="main-nav" id="main-nav" aria-label="Main navigation">
+        <a href="#platform">Platform</a>
+        <a href="#solutions">Solutions</a>
+        <a href="#benefits">Benefits</a>
+        <a href="#resources">Resources</a>
+      </nav>
+
+      <div class="nav-actions">
+        <a class="login-link" href="/login.html">Log in</a>
+        <a class="button button-small" href="#demo">Book a demo</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-glow hero-glow-left"></div>
+      <div class="hero-glow hero-glow-right"></div>
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <div class="eyebrow"><span></span> Built for modern lending teams</div>
+          <h1>Move faster.<br><em>Lend smarter.</em></h1>
+          <p class="hero-text">One intelligent platform to streamline loan origination, automate approvals, and grow your portfolio with confidence.</p>
+          <div class="hero-actions">
+            <a class="button" href="/register.html">Get started <span aria-hidden="true">→</span></a>
+            <a class="text-link" href="#platform"><span class="play-icon" aria-hidden="true">▶</span> See how it works</a>
+          </div>
+          <div class="hero-proof">
+            <div class="avatar-stack" aria-hidden="true">
+              <span>AA</span><span>KM</span><span>LO</span>
+            </div>
+            <div><strong>4.9/5</strong><span class="stars">★★★★★</span><small>Trusted by lending teams</small></div>
+          </div>
+        </div>
+
+        <div class="hero-visual" aria-label="Loan portfolio dashboard preview">
+          <div class="dashboard-card">
+            <div class="dashboard-head">
+              <div>
+                <span class="dashboard-kicker">Portfolio overview</span>
+                <h2>Welcome</h2>
+              </div>
+              <button class="icon-button" type="button" aria-label="Notifications">
+                <svg viewBox="0 0 24 24"><path d="M18 8a6 6 0 0 0-12 0c0 7-3 7-3 9h18c0-2-3-2-3-9"/><path d="M10 21h4"/></svg>
+              </button>
+            </div>
+            <div class="metric-grid">
+              <div class="metric">
+                <span>Active loans</span>
+                <strong>1,284</strong>
+                <small class="positive">↑ 12.8%</small>
+              </div>
+              <div class="metric">
+                <span>Portfolio value</span>
+                <strong>₦48.6M</strong>
+                <small class="positive">↑ 8.4%</small>
+              </div>
+              <div class="metric">
+                <span>Approval rate</span>
+                <strong>92.4%</strong>
+                <small class="positive">↑ 4.2%</small>
+              </div>
+            </div>
+            <div class="chart-card">
+              <div class="chart-head"><span>Loan performance</span><button type="button">Last 6 months⌄</button></div>
+              <div class="chart">
+                <div class="chart-lines"><i></i><i></i><i></i><i></i></div>
+                <svg viewBox="0 0 600 210" preserveAspectRatio="none" role="img" aria-label="Upward loan performance chart">
+                  <defs>
+                    <linearGradient id="area" x1="0" y1="0" x2="0" y2="1">
+                      <stop offset="0%" stop-color="#2557c8" stop-opacity=".22"/>
+                      <stop offset="100%" stop-color="#2557c8" stop-opacity=".02"/>
+                    </linearGradient>
+                  </defs>
+                  <path class="area" d="M0 170 C55 155,75 160,120 145 S190 110,240 125 S310 95,360 105 S430 55,480 70 S550 35,600 42 L600 210 L0 210 Z"/>
+                  <path class="line" d="M0 170 C55 155,75 160,120 145 S190 110,240 125 S310 95,360 105 S430 55,480 70 S550 35,600 42"/>
+                </svg>
+                <div class="chart-labels"><span>Jan</span><span>Feb</span><span>Mar</span><span>Apr</span><span>May</span><span>Jun</span></div>
+              </div>
+            </div>
+          </div>
+          <div class="approval-toast">
+            <span class="toast-icon">✓</span>
+            <div><strong>Loan approved</strong><small>Application #LN-28491</small></div>
+            <span class="toast-amount">₦24,500</span>
+          </div>
+          <div class="risk-chip"><span>Risk score</span><strong>Excellent</strong></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="logo-strip" aria-label="Companies using LoanFlow">
+      <div class="container logos">
+        <span>TRUSTED BY LEADING FINANCIAL TEAMS</span>
+        <div class="logo-word"><b>◆</b> Northbank</div>
+        <div class="logo-word"><b>◉</b> Meridian</div>
+        <div class="logo-word"><b>▰</b> Arcadia</div>
+        <div class="logo-word"><b>▲</b> Summit</div>
+        <div class="logo-word"><b>✣</b> Elevate</div>
+      </div>
+    </section>
+
+    <section class="features" id="platform">
+      <div class="container">
+        <div class="section-heading">
+          <div class="eyebrow"><span></span> One powerful platform</div>
+          <h2>Everything you need to lend<br>with confidence</h2>
+          <p>Replace disconnected tools and manual processes with a single, secure lending workflow.</p>
+        </div>
+        <div class="feature-grid" id="solutions">
+          <article class="feature-card">
+            <div class="feature-icon blue">
+              <svg viewBox="0 0 24 24"><path d="M4 21V10l8-6 8 6v11"/><path d="M9 21v-7h6v7"/><path d="M9 10h6"/></svg>
+            </div>
+            <h3>Loan origination</h3>
+            <p>Move applications from lead to approval with guided, digital-first workflows.</p>
+            <a href="#demo">Learn more <span>→</span></a>
+          </article>
+          <article class="feature-card">
+            <div class="feature-icon teal">
+              <svg viewBox="0 0 24 24"><path d="M12 22a10 10 0 1 0 0-20 10 10 0 0 0 0 20Z"/><path d="m8 12 2.5 2.5L16 9"/></svg>
+            </div>
+            <h3>Smart underwriting</h3>
+            <p>Make consistent decisions faster with automated checks and clear risk insights.</p>
+            <a href="#demo">Learn more <span>→</span></a>
+          </article>
+          <article class="feature-card">
+            <div class="feature-icon amber">
+              <svg viewBox="0 0 24 24"><path d="M3 3v18h18"/><path d="m7 16 4-4 3 2 5-7"/></svg>
+            </div>
+            <h3>Portfolio insights</h3>
+            <p>Track performance, spot risk, and uncover growth opportunities in real time.</p>
+            <a href="#demo">Learn more <span>→</span></a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="benefits" id="benefits">
+      <div class="container benefits-grid">
+        <div class="benefit-visual">
+          <div class="application-card">
+            <div class="application-head"><span>Application review</span><strong>#LN-28491</strong></div>
+            <div class="applicant">
+              <div class="applicant-avatar">JM</div>
+              <div><strong>Jordan Mitchell</strong><small>Small business · 4.8 years</small></div>
+              <span class="status">In review</span>
+            </div>
+            <div class="form-row"><span>Requested amount</span><strong>₦24,500</strong></div>
+            <div class="form-row"><span>Loan purpose</span><strong>Equipment</strong></div>
+            <div class="form-row"><span>Credit score</span><strong>742 <small>Excellent</small></strong></div>
+            <div class="decision-row">
+              <button type="button" class="secondary-action">Request details</button>
+              <button type="button" class="approve-action">Approve loan</button>
+            </div>
+          </div>
+          <div class="automation-card">
+            <span class="automation-icon">✓</span>
+            <div><strong>4 checks completed</strong><small>Identity · Income · Credit · Collateral</small></div>
+          </div>
+        </div>
+        <div class="benefit-copy">
+          <div class="eyebrow"><span></span> Faster from start to finish</div>
+          <h2>Turn complexity into a clear path forward</h2>
+          <p>Give every application the attention it deserves while automation handles repetitive work.</p>
+          <ul class="check-list">
+            <li><span>✓</span><div><strong>Automate routine decisions</strong><small>Set rules once and process applications consistently.</small></div></li>
+            <li><span>✓</span><div><strong>Keep applicants informed</strong><small>Send timely updates and collect documents in one place.</small></div></li>
+            <li><span>✓</span><div><strong>Reduce operational risk</strong><small>Maintain a complete, audit-ready activity trail.</small></div></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="cta" id="demo">
+      <div class="container cta-inner">
+        <div>
+          <div class="eyebrow light"><span></span> Ready when you are</div>
+          <h2>Build better lending<br>experiences today.</h2>
+        </div>
+        <div class="cta-action">
+          <a class="button button-white" href="mailto:hello@loanflow.com">Book a demo <span>→</span></a>
+          <small>No commitment. Personalized for your team.</small>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer id="resources">
+    <div class="container footer-main">
+      <a class="brand footer-brand" href="#top">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 24 24"><path d="M6.5 12.5 11 17l6.5-9"/><path d="M4 20h16"/></svg>
+        </span>
+        <span>Loan<span>Flow</span></span>
+      </a>
+      <p>Smarter lending for ambitious financial teams.</p>
+    </div>
+  </footer>
+
+  <script src="/js/main.js" defer></script>
 </body>
 </html>

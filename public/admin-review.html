@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Review a LoanFlow loan application.">
+  <title>Review application | LoanFlow Admin</title>
+  <link rel="stylesheet" href="/css/style.css">
+</head>
+<body class="portal-page admin-review-page" id="admin-review-page">
+  <header class="review-topbar">
+    <a class="brand" href="/admin-portal.html" aria-label="LoanFlow admin dashboard">
+      <span class="brand-mark" aria-hidden="true">
+        <svg viewBox="0 0 24 24"><path d="M6.5 12.5 11 17l6.5-9"/><path d="M4 20h16"/></svg>
+      </span>
+      <span>Loan<span>Flow</span></span>
+      <span class="admin-brand-label">ADMIN</span>
+    </a>
+    <a class="review-back-link" href="/admin-portal.html#applications">← Back to applications</a>
+  </header>
+
+  <main class="review-content" id="review-content">
+    <div class="review-breadcrumb"><a href="/admin-portal.html">Admin dashboard</a><span>/</span><a href="/admin-portal.html#applications">Applications</a><span>/</span>Review</div>
+
+    <section class="review-title-row">
+      <div>
+        <span class="portal-kicker">APPLICATION REVIEW</span>
+        <h1>Review loan application</h1>
+        <p>Verify the application details before making a decision.</p>
+      </div>
+      <span class="application-status status-review" id="review-status" aria-live="polite">In review</span>
+    </section>
+
+    <div class="review-layout">
+      <div class="review-main-column">
+        <section class="portal-panel review-panel">
+          <div class="review-panel-heading">
+            <div class="review-applicant-avatar" id="review-initials">JM</div>
+            <div>
+              <h2 id="review-name">Jordan Mitchell</h2>
+              <p id="review-email">jordan.m@example.com</p>
+            </div>
+            <span class="review-application-id" id="review-id">LN-2026-00418</span>
+          </div>
+          <div class="review-details-grid">
+            <div><span>Loan type</span><strong id="review-loan-type">Small business</strong></div>
+            <div><span>Amount requested</span><strong id="review-amount">₦2,450,000</strong></div>
+            <div><span>Submitted</span><strong id="review-submitted">November 30, 2026</strong></div>
+            <div><span>Employment</span><strong id="review-employment">Self-employed</strong></div>
+            <div><span>Monthly income</span><strong id="review-income">₦1,200,000</strong></div>
+          </div>
+          <div class="review-purpose">
+            <span>Purpose of loan</span>
+            <p id="review-purpose">Purchase of equipment and working capital for the business.</p>
+          </div>
+        </section>
+
+        <section class="portal-panel review-checklist-panel">
+          <div class="panel-heading">
+            <div><h2>Review checklist</h2><p>Confirm the key information before deciding</p></div>
+          </div>
+          <ul class="review-checklist">
+            <li><span>✓</span>Applicant information reviewed</li>
+            <li><span>✓</span>Income and affordability checked</li>
+            <li><span>✓</span>Loan purpose and amount reviewed</li>
+          </ul>
+        </section>
+      </div>
+
+      <aside class="portal-panel review-decision-panel">
+        <span class="portal-kicker">DECISION</span>
+        <h2>Review this application</h2>
+        <p>Approve the request or reject it after reviewing the details.</p>
+        <div class="review-decision-actions" id="review-actions">
+          <button type="button" class="review-approve-button" data-decision="approve">Approve application</button>
+          <button type="button" class="review-reject-button" data-decision="reject">Reject application</button>
+        </div>
+        <p class="review-demo-note">Demo only: decisions are kept in this browser session and are not sent to a server.</p>
+        <div class="review-decision-message" id="review-decision-message" role="status" hidden></div>
+        <a class="review-return-link" href="/admin-portal.html#applications">Return to application queue →</a>
+      </aside>
+    </div>
+  </main>
+
+  <main class="review-not-found" id="review-not-found" hidden>
+    <h1>Application not found</h1>
+    <p>Choose an application from the admin dashboard to review it.</p>
+    <a class="button" href="/admin-portal.html#applications">Back to applications</a>
+  </main>
+  <script src="/js/main.js" defer></script>
+</body>
+</html>

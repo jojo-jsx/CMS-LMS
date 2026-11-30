@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="LoanFlow administration dashboard for managing applications, loans, borrowers, and repayments.">
+  <title>Admin dashboard | LoanFlow</title>
+  <link rel="stylesheet" href="/css/style.css">
+</head>
+<body class="portal-page admin-portal">
+  <aside class="portal-sidebar">
+    <a class="brand" href="/" aria-label="LoanFlow home">
+      <span class="brand-mark" aria-hidden="true">
+        <svg viewBox="0 0 24 24"><path d="M6.5 12.5 11 17l6.5-9"/><path d="M4 20h16"/></svg>
+      </span>
+      <span>Loan<span>Flow</span></span>
+    </a>
+
+    <div class="workspace-switch">
+      <span class="workspace-avatar">N</span>
+      <span><strong>Northbank</strong><small>Admin workspace</small></span>
+      <span class="workspace-chevron">⌄</span>
+    </div>
+
+    <span class="sidebar-label">MANAGEMENT</span>
+    <nav class="portal-nav" aria-label="Admin navigation">
+      <a class="active" href="#admin-dashboard" aria-current="page"><span class="nav-icon">▦</span>Dashboard</a>
+      <a href="#applications"><span class="nav-icon">▤</span>Applications <span class="nav-count">12</span></a>
+      <a href="#loans"><span class="nav-icon">◫</span>Loans</a>
+      <a href="#customers"><span class="nav-icon">♙</span>Borrowers</a>
+      <a href="#repayments"><span class="nav-icon">↻</span>Repayments</a>
+      <a href="#reports"><span class="nav-icon">▥</span>Reports</a>
+    </nav>
+
+    <div class="sidebar-bottom">
+      <div class="sidebar-profile">
+        <span class="profile-avatar">AM</span>
+        <span><strong>Alex Morgan</strong><small>Administrator</small></span>
+        <a class="sign-out" href="/index.html" aria-label="Log out">↗</a>
+      </div>
+    </div>
+  </aside>
+
+  <main class="portal-main" id="admin-dashboard">
+    <header class="portal-topbar">
+      <div class="breadcrumbs">Northbank <span>/</span> Admin dashboard</div>
+      <div class="topbar-actions">
+        <button class="portal-icon-button" type="button" aria-label="Search">⌕</button>
+        <button class="portal-icon-button notification-button" type="button" aria-label="Notifications">♧<i></i></button>
+        <span class="topbar-divider"></span>
+        <span class="topbar-date">Monday, November 30, 2026</span>
+      </div>
+    </header>
+
+    <div class="portal-content">
+      <section class="portal-welcome">
+        <div>
+          <span class="portal-kicker">ADMINISTRATION</span>
+          <h1>Welcome, Alex</h1>
+          <p>Here’s the latest activity across your lending operations.</p>
+        </div>
+        <a class="button portal-primary-button" href="/admin-review.html?application=LN-2026-00418">Review applications <span aria-hidden="true">→</span></a>
+      </section>
+
+      <section class="portal-metrics" aria-label="Lending operations summary">
+        <article class="portal-metric-card">
+          <div class="portal-metric-top"><span>Active loans</span><span class="metric-symbol blue-symbol">▤</span></div>
+          <strong>1,284</strong>
+          <div class="portal-metric-foot"><span class="trend-up">↑ 12.8%</span><span>vs. last month</span></div>
+        </article>
+        <article class="portal-metric-card">
+          <div class="portal-metric-top"><span>Amount disbursed</span><span class="metric-symbol teal-symbol">₦</span></div>
+          <strong>₦48.6M</strong>
+          <div class="portal-metric-foot"><span class="trend-up">↑ 8.4%</span><span>vs. last month</span></div>
+        </article>
+        <article class="portal-metric-card">
+          <div class="portal-metric-top"><span>Pending applications</span><span class="metric-symbol amber-symbol">◷</span></div>
+          <strong id="admin-pending-count">36</strong>
+          <div class="portal-metric-foot"><span class="trend-note">12 need review</span></div>
+        </article>
+        <article class="portal-metric-card">
+          <div class="portal-metric-top"><span>Repayment rate</span><span class="metric-symbol green-symbol">✓</span></div>
+          <strong>96.2%</strong>
+          <div class="portal-metric-foot"><span class="trend-up">↑ 2.1%</span><span>vs. last month</span></div>
+        </article>
+      </section>
+
+      <section class="portal-grid">
+        <article class="portal-panel performance-panel" id="reports">
+          <div class="panel-heading">
+            <div><h2>Disbursement overview</h2><p>Loan disbursements over the past six months</p></div>
+            <span class="portal-report-period">Last 6 months</span>
+          </div>
+          <div class="performance-summary"><strong>₦48.6M</strong><span class="trend-up">↑ 8.4%</span><small>total disbursed</small></div>
+          <div class="portal-chart">
+            <div class="portal-chart-y"><span>₦50M</span><span>₦40M</span><span>₦30M</span><span>₦20M</span><span>₦10M</span></div>
+            <div class="portal-chart-area">
+              <div class="portal-chart-grid"><i></i><i></i><i></i><i></i><i></i></div>
+              <svg viewBox="0 0 700 230" preserveAspectRatio="none" role="img" aria-label="Disbursements trend upward from January to June">
+                <defs><linearGradient id="admin-portfolio-fill" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#2557c8" stop-opacity=".2"/><stop offset="100%" stop-color="#2557c8" stop-opacity="0"/></linearGradient></defs>
+                <path class="admin-chart-fill" d="M0 190 C45 180 62 165 115 170 S190 130 235 146 S305 128 350 112 S420 128 465 90 S540 84 580 58 S650 50 700 28 L700 230 L0 230Z"/>
+                <path class="portal-chart-line" d="M0 190 C45 180 62 165 115 170 S190 130 235 146 S305 128 350 112 S420 128 465 90 S540 84 580 58 S650 50 700 28"/>
+              </svg>
+              <div class="portal-chart-x"><span>Jan</span><span>Feb</span><span>Mar</span><span>Apr</span><span>May</span><span>Jun</span></div>
+            </div>
+          </div>
+        </article>
+
+        <article class="portal-panel distribution-panel">
+          <div class="panel-heading">
+            <div><h2>Applications to review</h2><p>Items requiring staff attention</p></div>
+            <span class="admin-review-count" id="admin-review-count">12</span>
+          </div>
+          <div class="admin-queue">
+            <div><span class="queue-icon queue-blue">▤</span><span><strong>New applications</strong><small>Awaiting initial review</small></span><b>7</b></div>
+            <div><span class="queue-icon queue-amber">◷</span><span><strong>Documents requested</strong><small>Waiting for borrower</small></span><b>3</b></div>
+            <div><span class="queue-icon queue-teal">✓</span><span><strong>Ready for decision</strong><small>Checks completed</small></span><b id="admin-ready-count">2</b></div>
+          </div>
+          <a class="admin-queue-link" href="#applications">Open application queue <span>→</span></a>
+        </article>
+      </section>
+
+      <section class="portal-panel applications-panel" id="applications">
+        <div class="panel-heading">
+          <div><h2>Recent applications</h2><p>Review and manage the latest loan requests</p><small class="admin-action-note">Demo decisions stay in this browser session and are not saved to a server.</small></div>
+          <a class="view-all-link" href="#applications">View application queue <span>→</span></a>
+        </div>
+        <div class="table-scroll">
+          <table class="application-table">
+            <thead><tr><th>APPLICANT</th><th>LOAN TYPE</th><th>AMOUNT</th><th>SUBMITTED</th><th>STATUS</th><th></th></tr></thead>
+            <tbody>
+              <tr class="admin-application-row" data-application-id="LN-2026-00418"><td><span class="table-person"><i class="person-avatar lavender">JM</i><span><strong>Jordan Mitchell</strong><small>jordan.m@example.com</small></span></span></td><td>Small business</td><td class="amount-cell">₦2,450,000</td><td>Nov 30, 2026</td><td><span class="application-status status-review" aria-live="polite">In review</span></td><td><a class="row-action" href="/admin-review.html?application=LN-2026-00418">Review</a></td></tr>
+              <tr class="admin-application-row" data-application-id="LN-2026-00402"><td><span class="table-person"><i class="person-avatar peach">SC</i><span><strong>Sarah Chen</strong><small>sarah.c@example.com</small></span></span></td><td>Personal</td><td class="amount-cell">₦820,000</td><td>Nov 29, 2026</td><td><span class="application-status status-approved">Approved</span></td><td><span class="row-decision-label">Complete</span></td></tr>
+              <tr class="admin-application-row" data-application-id="LN-2026-00412"><td><span class="table-person"><i class="person-avatar mint">RP</i><span><strong>Robert Parker</strong><small>robert.p@example.com</small></span></span></td><td>Auto</td><td class="amount-cell">₦1,675,000</td><td>Nov 29, 2026</td><td><span class="application-status status-review" aria-live="polite">In review</span></td><td><a class="row-action" href="/admin-review.html?application=LN-2026-00412">Review</a></td></tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <section class="admin-lower-grid">
+        <article class="portal-panel applications-panel" id="loans">
+          <div class="panel-heading">
+            <div><h2>Loan portfolio</h2><p>Recently updated accounts</p></div>
+            <a class="view-all-link" href="#loans">View all <span>→</span></a>
+          </div>
+          <div class="table-scroll">
+            <table class="application-table">
+              <thead><tr><th>LOAN ID</th><th>BORROWER</th><th>BALANCE</th><th>STATUS</th></tr></thead>
+              <tbody>
+                <tr><td>LN-2026-00418</td><td>Jordan Mitchell</td><td class="amount-cell">₦2,100,000</td><td><span class="application-status status-approved">Active</span></td></tr>
+                <tr><td>LN-2026-00412</td><td>Sarah Chen</td><td class="amount-cell">₦640,000</td><td><span class="application-status status-approved">Active</span></td></tr>
+              </tbody>
+            </table>
+          </div>
+        </article>
+
+        <article class="portal-panel applications-panel" id="repayments">
+          <div class="panel-heading">
+            <div><h2>Repayments due</h2><p>Upcoming collections</p></div>
+            <a class="view-all-link" href="#repayments">View all <span>→</span></a>
+          </div>
+          <div class="admin-due-list">
+            <div><span class="person-avatar lavender">JM</span><span><strong>Jordan Mitchell</strong><small>Due Dec 01</small></span><b>₦125,000</b></div>
+            <div><span class="person-avatar peach">SC</span><span><strong>Sarah Chen</strong><small>Due Dec 02</small></span><b>₦42,500</b></div>
+            <div><span class="person-avatar mint">RP</span><span><strong>Robert Parker</strong><small>Due Dec 03</small></span><b>₦86,000</b></div>
+          </div>
+        </article>
+      </section>
+
+      <section class="portal-panel admin-borrowers-panel" id="customers">
+        <div class="panel-heading">
+          <div><h2>Borrowers</h2><p>Recently active borrower accounts</p></div>
+          <span class="admin-demo-label">Sample data</span>
+        </div>
+        <div class="admin-borrower-list">
+          <span>Jordan Mitchell</span><span>Sarah Chen</span><span>Robert Parker</span><span>Emma Wilson</span>
+        </div>
+      </section>
+
+      <footer class="portal-footer">LoanFlow admin workspace <span>·</span> Demo data for preview</footer>
+    </div>
+  </main>
+  <script src="/js/main.js" defer></script>
+</body>
+</html>

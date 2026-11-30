@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Manage your loans and repayments with LoanFlow.">
+  <title>My dashboard | LoanFlow</title>
+  <link rel="stylesheet" href="/css/style.css">
+</head>
+<body class="portal-page borrower-portal">
+  <aside class="portal-sidebar">
+    <a class="brand" href="/" aria-label="LoanFlow home">
+      <span class="brand-mark" aria-hidden="true">
+        <svg viewBox="0 0 24 24"><path d="M6.5 12.5 11 17l6.5-9"/><path d="M4 20h16"/></svg>
+      </span>
+      <span>Loan<span>Flow</span></span>
+    </a>
+
+    <div class="workspace-switch">
+      <span class="profile-avatar">AM</span>
+      <span><strong>Alex Morgan</strong><small>Personal account</small></span>
+    </div>
+
+    <span class="sidebar-label">YOUR ACCOUNT</span>
+    <nav class="portal-nav" aria-label="Account navigation">
+      <a class="active" href="#dashboard" aria-current="page"><span class="nav-icon">▦</span>Dashboard</a>
+      <a href="#loans"><span class="nav-icon">▤</span>My loans</a>
+      <a href="#repayments"><span class="nav-icon">↻</span>Repayments</a>
+    </nav>
+
+    <div class="sidebar-bottom">
+      <a class="portal-logout" href="/index.html"><span class="nav-icon">↪</span>Log out</a>
+      <div class="sidebar-profile">
+        <span class="profile-avatar">AM</span>
+        <span><strong>Alex Morgan</strong><small>Personal account</small></span>
+      </div>
+    </div>
+  </aside>
+
+  <main class="portal-main" id="dashboard">
+    <header class="portal-topbar">
+      <div class="breadcrumbs">My account <span>/</span> Dashboard</div>
+      <div class="topbar-actions">
+        <span class="topbar-date">Monday, November 30, 2026</span>
+        <span class="profile-avatar">AM</span>
+      </div>
+    </header>
+
+    <div class="portal-content">
+      <section class="portal-welcome">
+        <div>
+          <span class="portal-kicker">YOUR LOAN OVERVIEW</span>
+          <h1>Welcome</h1>
+          <p>Here’s an overview of your loans and upcoming repayments.</p>
+        </div>
+        <a class="button portal-primary-button" href="/apply-loan.html"><span aria-hidden="true">＋</span> Apply for a loan</a>
+      </section>
+
+      <section class="portal-metrics borrower-metrics" aria-label="Your loan summary">
+        <article class="portal-metric-card">
+          <div class="portal-metric-top"><span>Active loans</span><span class="metric-symbol blue-symbol">▤</span></div>
+          <strong>2</strong>
+          <div class="portal-metric-foot"><span>Personal and auto loans</span></div>
+        </article>
+        <article class="portal-metric-card">
+          <div class="portal-metric-top"><span>Total outstanding</span><span class="metric-symbol teal-symbol">₦</span></div>
+          <strong>₦18,450</strong>
+          <div class="portal-metric-foot"><span>Across your active loans</span></div>
+        </article>
+        <article class="portal-metric-card">
+          <div class="portal-metric-top"><span>Next repayment</span><span class="metric-symbol amber-symbol">◷</span></div>
+          <strong>₦425.00</strong>
+          <div class="portal-metric-foot"><span class="trend-note">Due December 15, 2026</span></div>
+        </article>
+        <article class="portal-metric-card">
+          <div class="portal-metric-top"><span>Payment history</span><span class="metric-symbol green-symbol">✓</span></div>
+          <strong>On track</strong>
+          <div class="portal-metric-foot"><span class="trend-up">All payments up to date</span></div>
+        </article>
+      </section>
+
+      <section class="portal-panel borrower-loans" id="loans">
+        <div class="panel-heading">
+          <div><h2>My loans</h2><p>View your current loan balances and status</p></div>
+          <a class="view-all-link" href="/apply-loan.html">Apply for a loan <span>→</span></a>
+        </div>
+        <div class="table-scroll">
+          <table class="application-table">
+            <thead><tr><th>LOAN</th><th>ORIGINAL AMOUNT</th><th>OUTSTANDING</th><th>NEXT PAYMENT</th><th>STATUS</th></tr></thead>
+            <tbody>
+              <tr><td><span class="table-person"><i class="person-avatar lavender">PL</i><span><strong>Personal loan</strong><small>LN-2026-00418</small></span></span></td><td class="amount-cell">₦12,000</td><td class="amount-cell">₦8,250</td><td>Dec 15, 2026</td><td><span class="application-status status-approved">Active</span></td></tr>
+              <tr><td><span class="table-person"><i class="person-avatar mint">AL</i><span><strong>Auto loan</strong><small>LN-2025-00192</small></span></span></td><td class="amount-cell">₦16,500</td><td class="amount-cell">₦10,200</td><td>Dec 22, 2026</td><td><span class="application-status status-approved">Active</span></td></tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <section class="portal-panel borrower-repayments" id="repayments">
+        <div class="panel-heading">
+          <div><h2>Recent repayments</h2><p>Your latest payment activity</p></div>
+          <a class="view-all-link" href="#repayments">View repayment history <span>→</span></a>
+        </div>
+        <div class="table-scroll">
+          <table class="application-table">
+            <thead><tr><th>PAYMENT</th><th>LOAN</th><th>DATE</th><th>AMOUNT</th><th>STATUS</th></tr></thead>
+            <tbody>
+              <tr><td><span class="table-person"><i class="payment-check">✓</i><span><strong>Monthly repayment</strong><small>Payment #08</small></span></span></td><td>Personal loan</td><td>Nov 15, 2026</td><td class="amount-cell">₦425.00</td><td><span class="application-status status-approved">Paid</span></td></tr>
+              <tr><td><span class="table-person"><i class="payment-check">✓</i><span><strong>Monthly repayment</strong><small>Payment #07</small></span></span></td><td>Auto loan</td><td>Nov 08, 2026</td><td class="amount-cell">₦610.00</td><td><span class="application-status status-approved">Paid</span></td></tr>
+              <tr><td><span class="table-person"><i class="payment-check">✓</i><span><strong>Monthly repayment</strong><small>Payment #06</small></span></span></td><td>Personal loan</td><td>Oct 15, 2026</td><td class="amount-cell">₦425.00</td><td><span class="application-status status-approved">Paid</span></td></tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <footer class="portal-footer">LoanFlow <span>·</span> Demo account information</footer>
+    </div>
+  </main>
+</body>
+</html>

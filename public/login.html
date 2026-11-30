@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Log in to your LoanFlow account.">
+  <title>Log in | LoanFlow</title>
+  <link rel="stylesheet" href="/css/style.css">
+</head>
+<body class="auth-page">
+  <main class="auth-layout">
+    <section class="auth-panel auth-intro">
+      <a class="brand" href="/" aria-label="LoanFlow home">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 24 24"><path d="M6.5 12.5 11 17l6.5-9"/><path d="M4 20h16"/></svg>
+        </span>
+        <span>Loan<span>Flow</span></span>
+      </a>
+      <div class="auth-intro-content">
+        <div class="eyebrow light"><span></span> Welcome back</div>
+        <h1>Your portfolio<br>at a glance.</h1>
+        <p>Review applications, monitor approvals, and keep lending on track.</p>
+      </div>
+    </section>
+
+    <section class="auth-panel auth-form-panel">
+      <form class="auth-form" id="login-form">
+        <div class="auth-heading">
+          <h2>Log in to LoanFlow</h2>
+          <p>New to LoanFlow? <a href="/register.html">Create an account</a></p>
+        </div>
+
+        <label>Work email<input type="email" name="email" autocomplete="email" placeholder="you@company.com" required></label>
+        <label>Password
+          <span class="password-heading"><a href="#">Forgot password?</a></span>
+          <input type="password" name="password" autocomplete="current-password" required>
+        </label>
+
+        <label class="terms remember-row">
+          <input type="checkbox" name="remember">
+          <span>Keep me logged in</span>
+        </label>
+
+        <button class="button auth-submit" type="submit">Log in <span aria-hidden="true">→</span></button>
+      </form>
+    </section>
+  </main>
+  <script src="/js/main.js" defer></script>
+</body>
+</html>
