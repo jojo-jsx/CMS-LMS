@@ -3,47 +3,98 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Log in to your LoanFlow account.">
-  <title>Log in | LoanFlow</title>
+  <meta name="description" content="Log in to your CREDORA account.">
+  <title>Log in | CREDORA</title>
   <link rel="stylesheet" href="/css/style.css">
 </head>
 <body class="auth-page">
-  <main class="auth-layout">
-    <section class="auth-panel auth-intro">
-      <a class="brand" href="/" aria-label="LoanFlow home">
-        <span class="brand-mark" aria-hidden="true">
-          <svg viewBox="0 0 24 24"><path d="M6.5 12.5 11 17l6.5-9"/><path d="M4 20h16"/></svg>
-        </span>
-        <span>Loan<span>Flow</span></span>
+  <header class="auth-site-header">
+    <div class="auth-nav-wrap">
+      <a class="brand brand-logo auth-brand" href="/" aria-label="CREDORA home">
+        <img src="/logo.png" alt="CREDORA">
       </a>
-      <div class="auth-intro-content">
-        <div class="eyebrow light"><span></span> Welcome back</div>
-        <h1>Your portfolio<br>at a glance.</h1>
-        <p>Review applications, monitor approvals, and keep lending on track.</p>
+      <div class="auth-site-title">
+        <strong>Loan Management System</strong>
+        <span>CREDORA · CUSTOMER PORTAL</span>
       </div>
-    </section>
+      <nav class="auth-main-nav" aria-label="Main navigation">
+        <a href="/">Home</a>
+        <a href="/#platform">Loan types</a>
+        <a href="/#benefits">How it works</a>
+      </nav>
+      <div class="auth-nav-actions">
+        <a class="auth-nav-login" href="/login.html" aria-current="page">Log in</a>
+        <a class="button button-small" href="/register.html">Register</a>
+      </div>
+    </div>
+  </header>
 
-    <section class="auth-panel auth-form-panel">
-      <form class="auth-form" id="login-form">
-        <div class="auth-heading">
-          <h2>Log in to LoanFlow</h2>
-          <p>New to LoanFlow? <a href="/register.html">Create an account</a></p>
+  <main class="auth-main">
+    <div class="auth-shell">
+      <section class="auth-card" aria-labelledby="auth-title">
+        <div class="auth-card-heading">
+          <span class="auth-card-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24"><path d="M3 9h18L12 4 3 9Z"/><path d="M5 10v8m4-8v8m6-8v8m4-8v8M3 20h18"/></svg>
+          </span>
+          <div>
+            <h1 id="auth-title">Log in to your account</h1>
+            <p>Customers and administrators use this same page.</p>
+          </div>
         </div>
 
-        <label>Work email<input type="email" name="email" autocomplete="email" placeholder="you@company.com" required></label>
-        <label>Password
-          <span class="password-heading"><a href="#">Forgot password?</a></span>
-          <input type="password" name="password" autocomplete="current-password" required>
-        </label>
+        <nav class="auth-switch" aria-label="Account access">
+          <a class="active" href="/login.html" aria-current="page">Log in</a>
+          <a href="/register.html">Register</a>
+        </nav>
 
-        <label class="terms remember-row">
-          <input type="checkbox" name="remember">
-          <span>Keep me logged in</span>
-        </label>
+        <form class="auth-form" id="login-form">
+          <label>Email address
+            <input type="email" name="email" autocomplete="email" placeholder="you@example.com" required>
+          </label>
+          <label>Password
+            <input type="password" name="password" autocomplete="current-password" required>
+          </label>
+          <div class="auth-form-options">
+            <label class="auth-check"><input type="checkbox" name="remember"><span>Keep me logged in</span></label>
+            <a href="#">Forgot password?</a>
+          </div>
+          <button class="button auth-submit" type="submit">Log in</button>
+        </form>
 
-        <button class="button auth-submit" type="submit">Log in <span aria-hidden="true">→</span></button>
-      </form>
-    </section>
+      </section>
+
+      <aside class="auth-aside">
+        <section class="auth-demo-card" aria-labelledby="demo-heading">
+          <div class="auth-aside-heading">
+            <span aria-hidden="true">↗</span>
+            <h2 id="demo-heading">Demo logins</h2>
+          </div>
+          <article class="auth-demo-option">
+            <div>
+              <span class="auth-demo-kicker">ADMINISTRATOR</span>
+              <strong>admin@loansystem.test</strong>
+              <p>Password: Admin@123</p>
+            </div>
+            <button type="button" data-demo-login data-email="admin@loansystem.test" data-password="Admin@123">Use <span aria-hidden="true">↗</span></button>
+          </article>
+          <article class="auth-demo-option">
+            <div>
+              <span class="auth-demo-kicker">CUSTOMER</span>
+              <strong>chidimna.okafor@example.com</strong>
+              <p>Password: Customer@123</p>
+            </div>
+            <button type="button" data-demo-login data-email="chidimna.okafor@example.com" data-password="Customer@123">Use <span aria-hidden="true">↗</span></button>
+          </article>
+          <p class="auth-demo-note">Administrators open the admin dashboard; customers open their own dashboard. Demo records are stored in this browser.</p>
+        </section>
+
+        <div class="auth-privacy-note">
+          <span aria-hidden="true">◇</span>
+          <p>This prototype uses sample data. Clearing browser data resets the demo.</p>
+        </div>
+        <a class="auth-back-link" href="/">Back to the loan catalogue</a>
+      </aside>
+    </div>
   </main>
   <script src="/js/main.js" defer></script>
 </body>

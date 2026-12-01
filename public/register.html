@@ -3,49 +3,111 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Create your LoanFlow account.">
-  <title>Register | LoanFlow</title>
+  <meta name="description" content="Create your CREDORA account.">
+  <title>Register | CREDORA</title>
   <link rel="stylesheet" href="/css/style.css">
 </head>
 <body class="auth-page">
-  <main class="auth-layout">
-    <section class="auth-panel auth-intro">
-      <a class="brand" href="/" aria-label="LoanFlow home">
-        <span class="brand-mark" aria-hidden="true">
-          <svg viewBox="0 0 24 24"><path d="M6.5 12.5 11 17l6.5-9"/><path d="M4 20h16"/></svg>
-        </span>
-        <span>Loan<span>Flow</span></span>
+  <header class="auth-site-header">
+    <div class="auth-nav-wrap">
+      <a class="brand brand-logo auth-brand" href="/" aria-label="CREDORA home">
+        <img src="/logo.png" alt="CREDORA">
       </a>
-      <div class="auth-intro-content">
-        <div class="eyebrow light"><span></span> Start lending smarter</div>
-        <h1>One platform.<br>Every loan.</h1>
-        <p>Bring applications, approvals, and portfolio performance together.</p>
+      <div class="auth-site-title">
+        <strong>Loan Management System</strong>
+        <span>CREDORA · CUSTOMER PORTAL</span>
       </div>
-    </section>
+      <nav class="auth-main-nav" aria-label="Main navigation">
+        <a href="/">Home</a>
+        <a href="/#platform">Loan types</a>
+        <a href="/#benefits">How it works</a>
+      </nav>
+      <div class="auth-nav-actions">
+        <a class="auth-nav-login" href="/login.html">Log in</a>
+        <a class="button button-small" href="/register.html" aria-current="page">Register</a>
+      </div>
+    </div>
+  </header>
 
-    <section class="auth-panel auth-form-panel">
-      <form class="auth-form" action="#" method="post">
-        <div class="auth-heading">
-          <h2>Create your account</h2>
-          <p>Already have an account? <a href="/login.html">Log in</a></p>
+  <main class="auth-main">
+    <div class="auth-shell auth-shell-register">
+      <section class="auth-card" aria-labelledby="auth-title">
+        <div class="auth-card-heading">
+          <span class="auth-card-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24"><path d="M3 9h18L12 4 3 9Z"/><path d="M5 10v8m4-8v8m6-8v8m4-8v8M3 20h18"/></svg>
+          </span>
+          <div>
+            <h1 id="auth-title">Create a customer account</h1>
+            <p>Customers and administrators use this same page.</p>
+          </div>
         </div>
 
-        <div class="name-fields">
-          <label>First name<input type="text" name="first-name" autocomplete="given-name" required></label>
-          <label>Last name<input type="text" name="last-name" autocomplete="family-name" required></label>
+        <nav class="auth-switch" aria-label="Account access">
+          <a href="/login.html">Log in</a>
+          <a class="active" href="/register.html" aria-current="page">Register</a>
+        </nav>
+
+        <form class="auth-form auth-register-form" action="#" method="post">
+          <label><span class="auth-label-text">Full name <span class="auth-required">*</span></span>
+            <input type="text" name="full-name" autocomplete="name" placeholder="Your full name" required>
+          </label>
+          <label><span class="auth-label-text">Email address <span class="auth-required">*</span></span>
+            <input type="email" name="email" autocomplete="email" placeholder="you@example.com" required>
+          </label>
+          <label><span class="auth-label-text">Phone number <span class="auth-required">*</span></span>
+            <input type="tel" name="phone" autocomplete="tel" placeholder="0803 412 7788" required>
+          </label>
+          <label><span class="auth-label-text">Residential address <span class="auth-required">*</span></span>
+            <input type="text" name="address" autocomplete="street-address" placeholder="Your residential address" required>
+          </label>
+          <div class="auth-password-fields">
+            <label><span class="auth-label-text">Password <span class="auth-required">*</span></span>
+              <input type="password" name="password" autocomplete="new-password" minlength="8" placeholder="At least 8 characters" required>
+            </label>
+            <label><span class="auth-label-text">Confirm password <span class="auth-required">*</span></span>
+              <input type="password" name="confirm-password" autocomplete="new-password" minlength="8" required>
+            </label>
+          </div>
+          <p class="auth-password-hint">Use at least 8 characters.</p>
+          <button class="button auth-submit" type="submit">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="7" r="3"/><path d="M6.5 20v-1a5.5 5.5 0 0 1 11 0v1M18 10a2.5 2.5 0 0 1 2.5 2.5v.5M21 20v-1a4 4 0 0 0-2-3.46"/></svg>
+            Create account
+          </button>
+        </form>
+      </section>
+
+      <aside class="auth-aside">
+        <section class="auth-demo-card" aria-labelledby="demo-heading">
+          <div class="auth-aside-heading">
+            <span aria-hidden="true">↗</span>
+            <h2 id="demo-heading">Demo logins</h2>
+          </div>
+          <article class="auth-demo-option">
+            <div>
+              <span class="auth-demo-kicker">ADMINISTRATOR</span>
+              <strong>admin@loansystem.test</strong>
+              <p>Password: Admin@123</p>
+            </div>
+            <a href="/login.html?demo=administrator">Use <span aria-hidden="true">↗</span></a>
+          </article>
+          <article class="auth-demo-option">
+            <div>
+              <span class="auth-demo-kicker">CUSTOMER</span>
+              <strong>chidimna.okafor@example.com</strong>
+              <p>Password: Customer@123</p>
+            </div>
+            <a href="/login.html?demo=customer">Use <span aria-hidden="true">↗</span></a>
+          </article>
+          <p class="auth-demo-note">Administrators open the admin dashboard; customers open their own dashboard. Demo records are stored in this browser.</p>
+        </section>
+
+        <div class="auth-privacy-note">
+          <span aria-hidden="true">◇</span>
+          <p>This prototype uses sample data. Clearing browser data resets the demo.</p>
         </div>
-        <label>Work email<input type="email" name="email" autocomplete="email" placeholder="you@company.com" required></label>
-        <label>Organization<input type="text" name="organization" autocomplete="organization" required></label>
-        <label>Password<input type="password" name="password" autocomplete="new-password" minlength="8" required></label>
-
-        <label class="terms">
-          <input type="checkbox" name="terms" required>
-          <span>I agree to the <a href="#">Terms of Service</a> and <a href="#">Privacy Policy</a>.</span>
-        </label>
-
-        <button class="button auth-submit" type="submit">Create account <span aria-hidden="true">→</span></button>
-      </form>
-    </section>
+        <a class="auth-back-link" href="/">Back to the loan catalogue</a>
+      </aside>
+    </div>
   </main>
 </body>
 </html>
