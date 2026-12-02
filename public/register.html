@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Create an account | Loan Management System</title>
+  <link rel="icon" type="image/svg+xml" href="/assets/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="/css/style.css">
+  <link rel="stylesheet" href="/css/landing.css">
+  <link rel="stylesheet" href="/css/auth.css">
+</head>
+<body>
+
+  <header class="lp-topbar">
+    <div class="container row row--between lp-topbar-inner">
+      <a href="/index.html"><img class="lp-logo" src="/assets/credora-logo.png" alt="Credora"></a>
+      <nav class="lp-nav text-sm" aria-label="Main">
+        <a href="/index.html">Home</a>
+        <a href="/index.html#loan-types">Loan types</a>
+        <a href="/index.html#how-it-works">How it works</a>
+      </nav>
+      <div class="row">
+        <a class="btn btn--outline btn--sm" href="/login.html">Log in</a>
+        <a class="btn btn--primary btn--sm" href="/register.html">Register</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="container section">
+    <div class="auth-wrap">
+
+      <div class="auth-head">
+        <p class="text-sm auth-eyebrow">A little support. A brighter future.</p>
+        <h1 class="hero-title">Your next chapter starts here.</h1>
+        <p class="text-muted">Take the first step with a customer account.</p>
+      </div>
+
+      <div class="card auth-card stack-lg">
+        <nav class="auth-tabs" aria-label="Account">
+          <a class="auth-tab text-sm" href="/register.html" aria-current="page">Register</a>
+        </nav>
+
+        <div class="stack">
+          <h2>Create a customer account</h2>
+          <p class="text-sm text-muted">Registering creates a customer account. The administrator account is set up by the system.</p>
+        </div>
+
+        <form class="form" id="register-form" novalidate>
+          <div class="note note--danger hidden" id="register-error" role="alert"></div>
+          <div class="note note--success hidden" id="register-success" role="status"></div>
+
+          <div class="field">
+            <label class="label" for="name">Full name</label>
+            <input class="input" id="name" name="name" type="text" autocomplete="name" placeholder="Chidinma Okafor" aria-describedby="name-error">
+            <span class="error-text hidden" id="name-error"></span>
+          </div>
+
+          <div class="field">
+            <label class="label" for="email">Email address</label>
+            <input class="input" id="email" name="email" type="email" autocomplete="email" placeholder="you@example.com" aria-describedby="email-error">
+            <span class="error-text hidden" id="email-error"></span>
+          </div>
+
+          <div class="field">
+            <label class="label" for="phone">Phone number</label>
+            <input class="input" id="phone" name="phone" type="tel" autocomplete="tel" placeholder="0803 412 7788" aria-describedby="phone-error">
+            <span class="error-text hidden" id="phone-error"></span>
+          </div>
+
+          <div class="field">
+            <label class="label" for="address">Residential address</label>
+            <input class="input" id="address" name="address" type="text" autocomplete="street-address" placeholder="14 Ikwerre Road, Port Harcourt" aria-describedby="address-error">
+            <span class="error-text hidden" id="address-error"></span>
+          </div>
+
+          <div class="form-row">
+            <div class="field">
+              <label class="label" for="password">Password</label>
+              <div class="auth-pw">
+                <input class="input" id="password" name="password" type="password" autocomplete="new-password" placeholder="Enter password" aria-describedby="password-hint password-error">
+                <button class="auth-pw-toggle text-xs" type="button" data-label="password" aria-label="Show password" aria-pressed="false">Show</button>
+              </div>
+              <span class="hint" id="password-hint">At least 8 characters.</span>
+              <span class="error-text hidden" id="password-error"></span>
+            </div>
+            <div class="field">
+              <label class="label" for="confirm_password">Confirm password</label>
+              <div class="auth-pw">
+                <input class="input" id="confirm_password" name="confirm_password" type="password" autocomplete="new-password" placeholder="Repeat password" aria-describedby="confirm_password-error">
+                <button class="auth-pw-toggle text-xs" type="button" data-label="confirm password" aria-label="Show confirm password" aria-pressed="false">Show</button>
+              </div>
+              <span class="error-text hidden" id="confirm_password-error"></span>
+            </div>
+          </div>
+
+          <button class="btn btn--primary auth-submit" type="submit">Create account</button>
+        </form>
+
+        <p class="text-sm text-muted auth-switch">Already registered? <a href="/login.html">Log in</a></p>
+      </div>
+
+    </div>
+  </main>
+
+  <footer class="footer lp-footer">
+    <div class="container">
+      <div class="grid lp-footer-grid">
+        <div class="stack">
+          <img class="lp-logo" src="/assets/credora-logo-white.png" alt="Credora">
+          <p class="text-sm">A university project bringing clarity to the loan lifecycle. Built for learning, not lending.</p>
+          <p class="text-xs lp-on-dark-muted">Made for understanding.</p>
+        </div>
+        <div class="stack">
+          <h4>Explore</h4>
+          <a href="/index.html">Home</a><a href="/index.html#loan-types">Loan types</a><a href="/index.html#how-it-works">How it works</a>
+        </div>
+        <div class="stack">
+          <h4>Get started</h4>
+          <a href="/register.html">Register</a><a href="/login.html">Log in</a><a href="/admin/login.html">Administrator login</a>
+        </div>
+        <div class="stack">
+          <h4>Designed for learning</h4>
+          <p class="text-sm">Seven loan types.</p><p class="text-sm">Two connected roles.</p><p class="text-sm">One transparent process.</p>
+        </div>
+      </div>
+      <div class="lp-footer-bottom row row--between">
+        <p>Standalone academic prototype. Not connected to any bank. No real money moves.</p>
+        <p class="lp-on-dark-muted">© 2026 Credora</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="/js/main.js" defer></script>
+  <script src="/js/auth.js" defer></script>
+</body>
+</html>

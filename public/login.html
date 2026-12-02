@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Log in | Loan Management System</title>
+  <link rel="icon" type="image/svg+xml" href="/assets/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="/css/style.css">
+  <link rel="stylesheet" href="/css/landing.css">
+  <link rel="stylesheet" href="/css/auth.css">
+</head>
+<body>
+
+  <header class="lp-topbar">
+    <div class="container row row--between lp-topbar-inner">
+      <a href="/index.html"><img class="lp-logo" src="/assets/credora-logo.png" alt="Credora"></a>
+      <nav class="lp-nav text-sm" aria-label="Main">
+        <a href="/index.html">Home</a>
+        <a href="/index.html#loan-types">Loan types</a>
+        <a href="/index.html#how-it-works">How it works</a>
+      </nav>
+      <div class="row">
+        <a class="btn btn--outline btn--sm" href="/login.html">Log in</a>
+        <a class="btn btn--primary btn--sm" href="/register.html">Register</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="container section">
+    <div class="auth-wrap">
+
+      <div class="auth-head">
+        <p class="text-sm auth-eyebrow">A little support. A brighter future.</p>
+        <h1 class="hero-title">Welcome back to Credora.</h1>
+        <p class="text-muted">One place to manage your loan journey.</p>
+      </div>
+
+      <div class="card auth-card stack-lg">
+        <nav class="auth-tabs" aria-label="Account">
+          <a class="auth-tab text-sm" href="/login.html" aria-current="page">Log in</a>
+        </nav>
+
+        <div class="stack">
+          <h2>Log in to your account</h2>
+          <p class="text-sm text-muted">Customers and the administrator use this same page.</p>
+        </div>
+
+        <form class="form" id="login-form" novalidate>
+          <div class="note note--danger hidden" id="login-error" role="alert"></div>
+
+          <div class="field">
+            <label class="label" for="email">Email address</label>
+            <input class="input" id="email" name="email" type="email" autocomplete="email" placeholder="you@example.com" aria-describedby="email-error">
+            <span class="error-text hidden" id="email-error"></span>
+          </div>
+
+          <div class="field">
+            <label class="label" for="password">Password</label>
+            <div class="auth-pw">
+              <input class="input" id="password" name="password" type="password" autocomplete="current-password" placeholder="Enter password" aria-describedby="password-error">
+              <button class="auth-pw-toggle text-xs" type="button" data-label="password" aria-label="Show password" aria-pressed="false">Show</button>
+            </div>
+            <span class="error-text hidden" id="password-error"></span>
+          </div>
+
+          <button class="btn btn--primary auth-submit" type="submit">Log in</button>
+        </form>
+
+        <p class="text-sm text-muted auth-switch">No account yet? <a href="/register.html">Register here</a></p>
+      </div>
+
+      <!-- ===== DEMO LOGINS: START (optional, delete this whole block, and the matching block at the end of auth.js, before the project goes live) ===== -->
+      <aside class="card stack auth-demo" aria-labelledby="demo-title">
+        <h3 id="demo-title">Demo logins</h3>
+        <p class="text-xs text-muted">For testing the prototype only. Records are not shared with any real system.</p>
+
+        <div class="auth-demo-item" data-demo-item>
+          <div>
+            <p class="text-xs text-muted">Administrator</p>
+            <p class="text-sm" data-demo-email>admin@loansystem.test</p>
+            <p class="text-xs text-muted">Password: <span data-demo-password>Admin@123</span></p>
+          </div>
+          <button class="btn btn--outline btn--sm" type="button" data-demo-fill>Use these</button>
+        </div>
+
+        <div class="auth-demo-item" data-demo-item>
+          <div>
+            <p class="text-xs text-muted">Customer</p>
+            <p class="text-sm" data-demo-email>chidinma.okafor@example.com</p>
+            <p class="text-xs text-muted">Password: <span data-demo-password>Customer@123</span></p>
+          </div>
+          <button class="btn btn--outline btn--sm" type="button" data-demo-fill>Use these</button>
+        </div>
+      </aside>
+      <!-- ===== DEMO LOGINS: END ===== -->
+
+    </div>
+  </main>
+
+  <footer class="footer lp-footer">
+    <div class="container">
+      <div class="grid lp-footer-grid">
+        <div class="stack">
+          <img class="lp-logo" src="/assets/credora-logo-white.png" alt="Credora">
+          <p class="text-sm">A university project bringing clarity to the loan lifecycle. Built for learning, not lending.</p>
+          <p class="text-xs lp-on-dark-muted">Made for understanding.</p>
+        </div>
+        <div class="stack">
+          <h4>Explore</h4>
+          <a href="/index.html">Home</a><a href="/index.html#loan-types">Loan types</a><a href="/index.html#how-it-works">How it works</a>
+        </div>
+        <div class="stack">
+          <h4>Get started</h4>
+          <a href="/register.html">Register</a><a href="/login.html">Log in</a><a href="/admin/login.html">Administrator login</a>
+        </div>
+        <div class="stack">
+          <h4>Designed for learning</h4>
+          <p class="text-sm">Seven loan types.</p><p class="text-sm">Two connected roles.</p><p class="text-sm">One transparent process.</p>
+        </div>
+      </div>
+      <div class="lp-footer-bottom row row--between">
+        <p>Standalone academic prototype. Not connected to any bank. No real money moves.</p>
+        <p class="lp-on-dark-muted">© 2026 Credora</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="/js/main.js" defer></script>
+  <script src="/js/auth.js" defer></script>
+</body>
+</html>
