@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Loan Management System</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="/css/style.css">
+</head>
+
+<svg class="svg-definitions" aria-hidden="true">
+    <symbol id="icon-bank" viewBox="0 0 24 24">
+      <path d="M3 10h18M5 10v8M9 10v8M15 10v8M19 10v8M3 20h18M12 3l9 5H3l9-5Z"/>
+    </symbol>
+    <symbol id="icon-grid" viewBox="0 0 24 24">
+      <circle cx="12" cy="12" r="9"/><path d="M12 3v18M3 12h18M7 7h10M7 17h10"/>
+    </symbol>
+    <symbol id="icon-document" viewBox="0 0 24 24">
+      <path d="M14 3H6a2 2 0 0 0-2 2v14h14V7l-4-4Z"/><path d="M14 3v4h4M8 12h8M8 16h6"/>
+    </symbol>
+    <symbol id="icon-wallet" viewBox="0 0 24 24">
+      <path d="M3 7h16a2 2 0 0 1 2 2v9H5a2 2 0 0 1-2-2V7Zm0 0V5h14v2"/><path d="M16 12h5v4h-5a2 2 0 0 1 0-4Z"/>
+    </symbol>
+    <symbol id="icon-user" viewBox="0 0 24 24">
+      <circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/>
+    </symbol>
+    <symbol id="icon-logout" viewBox="0 0 24 24">
+      <path d="M10 4H5v16h5M14 8l4 4-4 4M18 12H8"/>
+    </symbol>
+    <symbol id="icon-clock" viewBox="0 0 24 24">
+      <circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/>
+    </symbol>
+  </svg>
+
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a class="brand" href="#" aria-label="Credora customer portal home">
+        <img class="brand-logo" src="credora-logo.svg" alt="Credora">
+      </a>
+
+      <nav class="primary-nav" aria-label="Primary navigation">
+        <button class="nav-link active" type="button" data-section="dashboard">
+          <svg><use href="#icon-grid"/></svg><span>Dashboard</span>
+        </button>
+        <button class="nav-link" type="button" data-section="apply">
+          <svg><use href="#icon-document"/></svg><span>Apply for Loan</span>
+        </button>
+        <button class="nav-link" type="button" data-section="loan">
+          <svg><use href="#icon-wallet"/></svg><span>My Loan</span>
+        </button>
+      </nav>
+
+      <div class="account-actions">
+        <button class="account-button" type="button">
+          <svg><use href="#icon-user"/></svg><span>Chidinma Okafor</span>
+        </button>
+        <button class="logout-button" type="button">
+          <svg><use href="#icon-logout"/></svg><span>Logout</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main class="dashboard">
+    <section class="portal-section" id="section-dashboard" data-page="dashboard">
+    <section class="welcome">
+      <div>
+        <p class="eyebrow">CUSTOMER DASHBOARD</p>
+        <h1>Welcome back, Chidinma</h1>
+        <p class="welcome-copy">Track your loan applications, read the administrator’s remarks and follow your repayment schedule.</p>
+      </div>
+      <div class="welcome-actions">
+        <button class="button button-primary" type="button" data-section="apply">
+          <svg><use href="#icon-document"/></svg>Apply for a loan
+        </button>
+        <button class="button button-secondary" type="button" data-section="loan">
+          <svg><use href="#icon-wallet"/></svg>View my loan
+        </button>
+      </div>
+    </section>
+
+    <section class="stats-grid" aria-label="Account summary">
+      <article class="stat-card">
+        <div>
+          <p>Applications submitted</p>
+          <strong>3</strong>
+          <span>All applications on this account</span>
+        </div>
+        <span class="stat-icon"><svg><use href="#icon-document"/></svg></span>
+      </article>
+      <article class="stat-card">
+        <div>
+          <p>Latest application status</p>
+          <strong class="status-badge amber">Pending Review</strong>
+          <span>LN-2026-0003</span>
+        </div>
+        <span class="stat-icon"><svg><use href="#icon-clock"/></svg></span>
+      </article>
+      <article class="stat-card">
+        <div>
+          <p>Active loan balance</p>
+          <strong>₦466,666.66</strong>
+          <span>Outstanding on your current loan</span>
+        </div>
+        <span class="stat-icon"><svg><use href="#icon-wallet"/></svg></span>
+      </article>
+    </section>
+
+    <section class="content-grid">
+      <article class="panel applications-panel">
+        <div class="panel-header">
+          <h2>My applications</h2>
+          <p>Select an application to read the details and the administrator’s remarks.</p>
+        </div>
+        <div class="applications-table" role="table" aria-label="Loan applications">
+          <div class="table-head" role="row">
+            <span role="columnheader">Reference</span>
+            <span role="columnheader">Loan type</span>
+            <span role="columnheader">Amount</span>
+            <span role="columnheader">Status</span>
+          </div>
+          <button class="table-row selected" type="button" data-id="LN-2026-0003" role="row">
+            <span role="cell"><strong>LN-2026-0003</strong><small>22 Nov 2026</small></span>
+            <span role="cell">Salary Advance</span>
+            <span role="cell">₦200,000</span>
+            <span role="cell"><span class="status-badge amber">Pending Review</span></span>
+          </button>
+          <button class="table-row" type="button" data-id="LN-2026-0001" role="row">
+            <span role="cell"><strong>LN-2026-0001</strong><small>14 Oct 2026</small></span>
+            <span role="cell">Personal</span>
+            <span role="cell">₦500,000</span>
+            <span role="cell"><span class="status-badge green">Approved</span></span>
+          </button>
+          <button class="table-row" type="button" data-id="LN-2026-0006" role="row">
+            <span role="cell"><strong>LN-2026-0006</strong><small>29 Sept 2026</small></span>
+            <span role="cell">Student</span>
+            <span role="cell">₦120,000</span>
+            <span role="cell"><span class="status-badge red">Rejected</span></span>
+          </button>
+        </div>
+        <p class="panel-note">You can only see applications submitted on your account.</p>
+      </article>
+
+      <aside class="application-details" aria-live="polite">
+        <article class="panel details-panel">
+          <div class="details-header">
+            <div>
+              <h2 id="detail-reference">Application LN-2026-0003</h2>
+              <p id="detail-date">Submitted 22 Nov 2026</p>
+            </div>
+            <span id="detail-status" class="status-badge amber">Pending Review</span>
+          </div>
+          <dl class="details-list" id="detail-list"></dl>
+        </article>
+
+        <article class="panel remarks-panel">
+          <div class="panel-header compact">
+            <h2>Administrator’s remarks</h2>
+            <p>Every decision is recorded with a reason.</p>
+          </div>
+          <p class="remarks-copy" id="remarks-copy">
+            No decision has been recorded yet. Your application is waiting for review.
+          </p>
+        </article>
+      </aside>
+    </section>
+    </section>
+    <section class="portal-page" id="section-apply" data-page="apply" hidden>
+    <section class="page-intro">
+      <div>
+        <p class="eyebrow">APPLY FOR A LOAN</p>
+        <h1>One form for all seven loan types</h1>
+        <p>Your income, employment and existing debt are copied onto this application as a snapshot for the administrator’s review.</p>
+      </div>
+      <button class="button button-secondary" type="button" data-section="dashboard">← &nbsp;My applications</button>
+    </section>
+    <div class="form-layout">
+      <form class="panel application-form" id="loan-form">
+        <div class="panel-header"><h2>Application details</h2><p>All fields are required. Interest is simple flat interest.</p></div>
+        <div class="form-fields">
+          <label>Loan type <b>*</b>
+            <select id="loan-type" required>
+              <option value="Personal" data-rate="12">Personal · 12% flat p.a.</option>
+              <option value="Salary Advance" data-rate="10">Salary Advance · 10% flat p.a.</option>
+              <option value="Business" data-rate="15">Business · 15% flat p.a.</option>
+              <option value="Student" data-rate="8">Student · 8% flat p.a.</option>
+              <option value="Emergency" data-rate="14">Emergency · 14% flat p.a.</option>
+              <option value="Mortgage" data-rate="9">Mortgage · 9% flat p.a.</option>
+              <option value="Auto" data-rate="11">Auto · 11% flat p.a.</option>
+            </select>
+          </label>
+          <p class="field-hint" id="loan-description">Everyday needs such as rent, school fees, medical bills and home repairs, repaid monthly. Range: ₦50,000 – ₦2,000,000.</p>
+          <div class="form-row">
+            <label>Amount requested (₦) <b>*</b><input id="loan-amount" type="number" min="50000" max="2000000" step="1000" placeholder="500000" required></label>
+            <label>Duration (months) <b>*</b><input id="loan-duration" type="number" min="1" max="60" value="12" required><small>Monthly repayments only.</small></label>
+          </div>
+          <label>Purpose of the loan <b>*</b><textarea id="loan-purpose" rows="4" placeholder="Tell the administrator what this loan will be used for." required></textarea></label>
+          <div class="form-divider">FINANCIAL SNAPSHOT</div>
+          <label>Employment status <b>*</b><select required><option>Salaried Worker</option><option>Self-employed</option><option>Student</option><option>Unemployed</option></select></label>
+          <div class="form-row">
+            <label>Monthly income (₦) <b>*</b><input type="number" min="0" value="450000" required></label>
+            <label>Existing monthly debt (₦) <b>*</b><input type="number" min="0" value="60000" required></label>
+          </div>
+          <button class="button button-primary submit-button" type="submit">➤ &nbsp;Submit application</button>
+          <p class="submit-note">Submitting creates an application with the status <strong>Pending Review</strong>.</p>
+        </div>
+      </form>
+      <aside class="estimate-column">
+        <article class="panel estimate-card"><div class="panel-header"><h2>Estimate</h2><p>Calculated live from the loan type’s flat annual rate.</p></div><div class="estimate-content" id="estimate-content">Enter an amount and duration to see the interest, total repayment and monthly instalment.</div></article>
+        <article class="review-note"><strong>ⓘ &nbsp; Used for review only</strong><p>The affordability indicator is guidance for the administrator. It is not a credit score and never decides an application automatically.</p></article>
+      </aside>
+    </div>
+    </section>
+
+    <section class="portal-page" id="section-loan" data-page="loan" hidden>
+    <section class="loan-intro">
+      <div><p class="eyebrow">MY LOAN</p><h1>Personal loan</h1><p>Reference LN-2026-0001</p></div>
+      <div class="loan-badges"><span class="status-badge green">● &nbsp;Active</span><span class="simulated-badge">♟ &nbsp;SIMULATED DISBURSEMENT</span></div>
+    </section>
+    <div class="loan-layout">
+      <article class="panel terms-card"><div class="panel-header"><h2>Loan terms</h2><p>Figures calculated by the system using simple flat interest.</p></div><dl class="terms-list">
+        <div><dt>Principal</dt><dd>₦500,000</dd></div><div><dt>Annual rate (flat)</dt><dd>12%</dd></div><div><dt>Duration</dt><dd>12 months</dd></div><div><dt>Total interest</dt><dd>₦60,000</dd></div><div class="terms-gap"><dt>Total due</dt><dd>₦560,000</dd></div><div><dt>Amount paid</dt><dd class="paid-amount">₦93,333.34</dd></div><div class="balance-row"><dt>Balance</dt><dd>₦466,666.66</dd></div><div><dt>Status</dt><dd><span class="status-badge green">● &nbsp;Active</span></dd></div><div><dt>Disbursed</dt><dd>19 Sept 2026 <span class="simulated-badge small">♟ SIMULATED</span></dd></div>
+      </dl></article>
+      <div class="loan-tables">
+        <article class="panel schedule-card"><div class="panel-header"><h2>Repayment schedule</h2><p>Monthly instalments. The final instalment is adjusted so the rows add up exactly to the total due.</p></div><div class="responsive-table"><table><thead><tr><th>#</th><th>Due date</th><th>Amount due</th><th>Paid</th><th>Status</th></tr></thead><tbody id="schedule-rows"></tbody></table></div></article>
+        <article class="panel payment-card"><div class="panel-header"><h2>Payment history</h2><p>Recorded by the administrator. This table is read-only.</p></div><div class="responsive-table"><table><thead><tr><th>Paid on</th><th>Reference</th><th>Instalment</th><th>Amount</th><th>Type</th></tr></thead><tbody><tr><td>19 Nov 2026</td><td>RP-2026-0002</td><td>#2</td><td><strong>₦46,666.67</strong></td><td><span class="simulated-badge small">♟ SIMULATED</span></td></tr><tr><td>19 Oct 2026</td><td>RP-2026-0001</td><td>#1</td><td><strong>₦46,666.67</strong></td><td><span class="simulated-badge small">♟ SIMULATED</span></td></tr></tbody></table></div><p class="table-footnote">Only the administrator can record a repayment. All amounts are simulated.</p></article>
+      </div>
+    </div>
+    </section>
+  </main>
+
+  <script src="/js/user.js" defer></script>
+</body>
+</html>
