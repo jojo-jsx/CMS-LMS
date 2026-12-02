@@ -4,6 +4,8 @@
 .lp-topbar { background: var(--card); border-bottom: 1px solid var(--border); position: sticky; top: 0; z-index: 10; }
 .lp-topbar-inner { padding-block: var(--space-3); flex-wrap: nowrap; }
 .lp-logo { height: calc(var(--space-6) + var(--space-2)); width: auto; }
+.lp-topbar .lp-logo { height: var(--space-6); }
+@media (max-width: 639px) { .lp-topbar .lp-logo { height: var(--space-5); } }
 .lp-nav { display: none; gap: var(--space-6); }
 @media (min-width: 768px) { .lp-nav { display: flex; } }
 
