@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Apply for a loan | Loan Management System</title>
+  <link rel="icon" type="image/svg+xml" href="/assets/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="/css/style.css">
+  <link rel="stylesheet" href="/css/customer.css">
+</head>
+<body data-page="apply">
+
+  <header class="cu-topbar">
+    <div class="container row row--between cu-topbar-inner">
+      <a class="cu-brand" href="/customer/dashboard.html">
+        <img class="cu-logo" src="/assets/credora-logo.png" alt="Credora">
+        <span>Customer portal</span>
+      </a>
+      <nav class="cu-nav" aria-label="Customer">
+        <a href="/customer/dashboard.html">Dashboard</a>
+        <a href="/customer/apply.html" aria-current="page">Apply for loan</a>
+        <a href="/customer/loan.html">My loan</a>
+      </nav>
+      <div class="row">
+        <span class="text-sm" id="customer-name"></span>
+        <button class="btn btn--outline btn--sm" type="button" id="logout-btn">Logout</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container section cu-main stack-lg">
+
+    <div class="row row--between">
+      <div class="stack">
+        <h1>One form for all seven loan types</h1>
+        <p class="text-muted">Your income, employment and existing debt are copied onto this application as a snapshot for the administrator's review.</p>
+      </div>
+      <a class="btn btn--outline" href="/customer/dashboard.html">My applications</a>
+    </div>
+
+    <div class="cu-split cu-split--apply">
+
+      <div class="panel">
+        <div class="panel-header">
+          <div>
+            <h3>Application details</h3>
+            <p class="text-sm text-muted">All fields are required. Interest is simple flat interest.</p>
+          </div>
+        </div>
+        <div class="panel-body stack">
+          <div class="note note--success hidden" id="form-success" role="status"></div>
+          <div class="note note--danger hidden" id="form-error" role="alert"></div>
+
+          <form class="form" id="apply-form" novalidate>
+            <div class="field">
+              <label class="label" for="loan_type_id">Loan type</label>
+              <select class="select" id="loan_type_id" name="loan_type_id" required></select>
+              <span class="hint" id="loan-type-hint"></span>
+              <span class="error-text hidden" id="error-loan_type_id"></span>
+            </div>
+
+            <div class="form-row">
+              <div class="field">
+                <label class="label" for="amount_requested">Amount requested (₦)</label>
+                <input class="input" id="amount_requested" name="amount_requested" type="number" min="0" step="any" placeholder="500000" required>
+                <span class="error-text hidden" id="error-amount_requested"></span>
+              </div>
+              <div class="field">
+                <label class="label" for="duration_months">Duration (months)</label>
+                <input class="input" id="duration_months" name="duration_months" type="number" min="1" step="1" required>
+                <span class="hint">Monthly repayments only.</span>
+                <span class="error-text hidden" id="error-duration_months"></span>
+              </div>
+            </div>
+
+            <div class="field">
+              <label class="label" for="purpose">Purpose of the loan</label>
+              <textarea class="textarea" id="purpose" name="purpose" placeholder="Tell the administrator what this loan will be used for." required></textarea>
+              <span class="error-text hidden" id="error-purpose"></span>
+            </div>
+
+            <h4 class="cu-subhead">Financial snapshot</h4>
+
+            <div class="field">
+              <label class="label" for="employment_status">Employment status</label>
+              <select class="select" id="employment_status" name="employment_status" required>
+                <option value="">Choose employment status</option>
+                <option>Salaried Worker</option>
+                <option>Self-Employed</option>
+                <option>Business Owner</option>
+                <option>Farmer</option>
+                <option>Professional</option>
+              </select>
+              <span class="error-text hidden" id="error-employment_status"></span>
+            </div>
+
+            <div class="form-row">
+              <div class="field">
+                <label class="label" for="monthly_income">Monthly income (₦)</label>
+                <input class="input" id="monthly_income" name="monthly_income" type="number" min="0" step="any" required>
+                <span class="error-text hidden" id="error-monthly_income"></span>
+              </div>
+              <div class="field">
+                <label class="label" for="existing_monthly_debt">Existing monthly debt (₦)</label>
+                <input class="input" id="existing_monthly_debt" name="existing_monthly_debt" type="number" min="0" step="any" required>
+                <span class="error-text hidden" id="error-existing_monthly_debt"></span>
+              </div>
+            </div>
+
+            <button class="btn btn--primary" type="submit" id="submit-btn">Submit application</button>
+            <p class="text-xs text-muted text-center">Submitting creates an application with the status Pending Review.</p>
+          </form>
+        </div>
+      </div>
+
+      <div class="stack">
+        <div class="panel">
+          <div class="panel-header">
+            <div>
+              <h3>Estimate</h3>
+              <p class="text-sm text-muted">Estimate only. Final values are calculated by the system.</p>
+            </div>
+          </div>
+          <div class="panel-body" id="estimate-body"></div>
+        </div>
+        <div class="note">Used for review only. The affordability indicator is guidance for the administrator. It is not a credit score and never decides an application automatically.</div>
+      </div>
+
+    </div>
+  </main>
+
+  <footer class="footer">
+    Standalone academic prototype. Not connected to any bank. No real money moves.
+  </footer>
+
+  <script src="/js/main.js" defer></script>
+  <script src="/js/customer.js" defer></script>
+</body>
+</html>

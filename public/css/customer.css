@@ -1,0 +1,45 @@
+/* Customer pages only. Uses var(--...) tokens only. Loaded after style.css. */
+
+/* Top bar */
+.cu-topbar { background: var(--card); border-bottom: 1px solid var(--border); }
+.cu-topbar-inner { padding-block: var(--space-3); gap: var(--space-3) var(--space-4); }
+.cu-brand { display: flex; align-items: center; gap: var(--space-3); color: var(--text-muted); font-size: 12px; }
+.cu-brand:hover { text-decoration: none; }
+.cu-logo { height: var(--space-6); width: auto; }
+.cu-nav { order: 3; flex-basis: 100%; display: flex; flex-wrap: wrap; gap: var(--space-2); font-size: 14px; }
+@media (min-width: 768px) { .cu-nav { order: 0; flex-basis: auto; } }
+.cu-nav a { padding: var(--space-2) var(--space-3); border-radius: var(--radius-sm); color: var(--text-muted); font-weight: 600; }
+.cu-nav a:hover { background: var(--bg); text-decoration: none; }
+.cu-nav a[aria-current="page"] { background: var(--primary-light); color: var(--primary); }
+.cu-nav a:focus-visible { outline: none; box-shadow: var(--focus-ring); }
+
+/* Page spacing (the portal is denser than the landing page) */
+.container.cu-main { padding-block: var(--space-8); }
+
+/* Layouts: one column, two columns from 640px */
+.cu-split { display: grid; gap: var(--space-4); grid-template-columns: minmax(0, 1fr); align-items: start; }
+@media (min-width: 640px) {
+  .cu-split--dash  { grid-template-columns: minmax(0, 3fr) minmax(0, 2fr); }
+  .cu-split--apply { grid-template-columns: minmax(0, 2fr) minmax(0, 1fr); }
+  .cu-split--loan  { grid-template-columns: minmax(0, 2fr) minmax(0, 3fr); }
+}
+
+/* Key-value rows */
+.cu-kv { display: flex; justify-content: space-between; align-items: baseline; gap: var(--space-4); padding-block: var(--space-2); border-bottom: 1px solid var(--border); }
+.cu-kv:last-child { border-bottom: none; }
+.cu-kv dt { color: var(--text-muted); }
+.cu-kv dd { text-align: right; font-weight: 500; color: var(--heading); }
+.cu-kv--stack { flex-direction: column; align-items: flex-start; gap: var(--space-1); }
+.cu-kv--stack dd { text-align: left; font-weight: 400; color: var(--text); }
+.cu-balance { font-size: 1.4em; }
+
+/* Selectable table rows */
+.cu-row { cursor: pointer; }
+.cu-row:focus-visible { outline: var(--space-1) solid var(--primary-light); outline-offset: calc(var(--space-1) * -1); }
+.table tbody tr.cu-row.is-selected { background: var(--primary-light); }
+.table tbody tr.cu-row.is-selected td:first-child { box-shadow: inset var(--space-1) 0 0 var(--primary); }
+
+/* Misc */
+.cu-nowrap { white-space: nowrap; }
+.cu-subhead { font-size: 1em; padding-top: var(--space-4); border-top: 1px solid var(--border); }
+.cu-footnote { margin-top: var(--space-3); }

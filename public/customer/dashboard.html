@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Dashboard | Loan Management System</title>
+  <link rel="icon" type="image/svg+xml" href="/assets/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="/css/style.css">
+  <link rel="stylesheet" href="/css/customer.css">
+</head>
+<body data-page="dashboard">
+
+  <header class="cu-topbar">
+    <div class="container row row--between cu-topbar-inner">
+      <a class="cu-brand" href="/customer/dashboard.html">
+        <img class="cu-logo" src="/assets/credora-logo.png" alt="Credora">
+        <span>Customer portal</span>
+      </a>
+      <nav class="cu-nav" aria-label="Customer">
+        <a href="/customer/dashboard.html" aria-current="page">Dashboard</a>
+        <a href="/customer/apply.html">Apply for loan</a>
+        <a href="/customer/loan.html">My loan</a>
+      </nav>
+      <div class="row">
+        <span class="text-sm" id="customer-name"></span>
+        <button class="btn btn--outline btn--sm" type="button" id="logout-btn">Logout</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container section cu-main stack-lg">
+
+    <div class="row row--between">
+      <div class="stack">
+        <h1 id="welcome">Welcome back</h1>
+        <p class="text-muted">Track your loan applications, read the administrator's remarks and follow your repayment schedule.</p>
+      </div>
+      <div class="row">
+        <a class="btn btn--primary" href="/customer/apply.html">Apply for a loan</a>
+        <a class="btn btn--outline" href="/customer/loan.html">View my loan</a>
+      </div>
+    </div>
+
+    <div class="grid grid--stats">
+      <div class="stat">
+        <div class="stat-label">Applications submitted</div>
+        <div class="stat-value" id="stat-count">0</div>
+        <p class="text-xs text-muted">All applications on this account</p>
+      </div>
+      <div class="stat">
+        <div class="stat-label">Latest application status</div>
+        <div class="stat-value" id="stat-status"></div>
+        <p class="text-xs text-muted" id="stat-reference"></p>
+      </div>
+      <div class="stat">
+        <div class="stat-label">Active loan balance</div>
+        <div class="stat-value money" id="stat-balance">₦0.00</div>
+        <p class="text-xs text-muted">Outstanding on your current loan</p>
+      </div>
+    </div>
+
+    <div class="cu-split cu-split--dash">
+      <div class="panel">
+        <div class="panel-header">
+          <div>
+            <h3>My applications</h3>
+            <p class="text-sm text-muted">Select an application to read the details and the administrator's remarks.</p>
+          </div>
+        </div>
+        <div class="panel-body">
+          <div class="table-wrap">
+            <table class="table">
+              <thead>
+                <tr><th>Reference</th><th>Loan type</th><th class="text-right">Amount</th><th>Status</th></tr>
+              </thead>
+              <tbody id="applications-body"></tbody>
+            </table>
+          </div>
+          <p class="text-xs text-muted cu-footnote">You can only see applications submitted on your own account.</p>
+        </div>
+      </div>
+
+      <div class="panel" id="detail-panel"></div>
+    </div>
+
+    <div class="panel">
+      <div class="panel-header">
+        <div>
+          <h3>Administrator's remarks</h3>
+          <p class="text-sm text-muted">Every decision is recorded with a reason.</p>
+        </div>
+      </div>
+      <div class="panel-body" id="remarks-body"></div>
+    </div>
+
+  </main>
+
+  <footer class="footer">
+    Standalone academic prototype. Not connected to any bank. No real money moves.
+  </footer>
+
+  <script src="/js/main.js" defer></script>
+  <script src="/js/customer.js" defer></script>
+</body>
+</html>
