@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Admin dashboard | Loan Management System</title>
+  <link rel="icon" type="image/svg+xml" href="/assets/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="/css/style.css">
+  <link rel="stylesheet" href="/css/admin.css">
+</head>
+<body>
+
+  <header class="admin-header">
+    <div class="admin-header__inner">
+      <div class="brand">
+        <img class="brand__logo" src="/assets/credora-logo.png" alt="CREDORA">
+        <span class="brand__label text-xs text-muted">Administrator portal</span>
+      </div>
+      <nav class="pill-nav" aria-label="Admin">
+        <a class="pill-nav__item" href="/admin/dashboard.html" aria-current="page">Dashboard</a>
+        <a class="pill-nav__item" href="/admin/loans.html">Loans &amp; repayments</a>
+      </nav>
+      <div class="header-actions">
+        <div class="user-chip">
+          <span class="avatar text-xs">AB</span>
+          <span class="user-chip__name text-sm">Amina Barikpoa</span>
+        </div>
+        <a class="btn btn--outline btn--sm" href="/index.html">Logout</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="container section stack-lg">
+
+    <div class="page-head">
+      <div class="page-head__text">
+        <span class="eyebrow text-xs">Administrator dashboard</span>
+        <h1 class="hero-title">Good day, Amina</h1>
+        <p class="text-muted">Review applications, set loan terms, record simulated disbursements and track repayments.</p>
+      </div>
+      <a class="btn btn--primary" href="/admin/loans.html">Loans &amp; repayments</a>
+    </div>
+
+    <div class="grid grid--stats" id="stats"></div>
+
+    <div class="panel">
+      <div class="panel-header">
+        <div>
+          <h3>All applications</h3>
+          <p class="text-sm text-muted" id="app-count"></p>
+        </div>
+      </div>
+      <div class="tabs" id="filter-tabs" role="group" aria-label="Filter applications"></div>
+      <div class="table-wrap app-table">
+        <table class="table">
+          <thead>
+            <tr>
+              <th>Reference</th><th>Customer</th><th>Loan type</th>
+              <th class="num">Amount</th><th>Submitted</th><th>Status</th><th>Action</th>
+            </tr>
+          </thead>
+          <tbody id="app-body"></tbody>
+        </table>
+      </div>
+      <div class="app-list" id="app-list"></div>
+    </div>
+
+    <div class="panel">
+      <div class="panel-header">
+        <div>
+          <h3>Recent activity</h3>
+          <p class="text-sm text-muted">Latest decisions, disbursements and repayments.</p>
+        </div>
+      </div>
+      <div class="panel-body">
+        <ul class="activity" id="activity"></ul>
+      </div>
+    </div>
+
+  </main>
+
+  <footer class="footer">
+    <div class="footer__inner">
+      <div class="footer__brand">
+        <img class="brand__logo brand__logo--sm" src="/assets/credora-logo.png" alt="CREDORA">
+        <span>Standalone academic prototype. Not connected to any bank. No real money moves.</span>
+      </div>
+      <div class="footer__explore text-sm">
+        <span class="text-xs text-muted">Explore</span>
+        <span>Applications</span>
+        <span>Loans &amp; repayments</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="/js/main.js" defer></script>
+  <script src="/js/admin-common.js" defer></script>
+  <script src="/js/admin-dashboard.js" defer></script>
+</body>
+</html>

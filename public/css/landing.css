@@ -1,0 +1,76 @@
+/* Landing page only. Uses var(--...) tokens only. Loaded after style.css. */
+
+/* Top bar */
+.lp-topbar { background: var(--card); border-bottom: 1px solid var(--border); position: sticky; top: 0; z-index: 10; }
+.lp-topbar-inner { padding-block: var(--space-3); flex-wrap: nowrap; }
+.lp-logo { height: calc(var(--space-6) + var(--space-2)); width: auto; }
+.lp-topbar .lp-logo { height: var(--space-6); }
+@media (max-width: 639px) { .lp-topbar .lp-logo { height: var(--space-5); } }
+.lp-nav { display: none; gap: var(--space-6); }
+@media (min-width: 768px) { .lp-nav { display: flex; } }
+
+/* Shared helpers */
+.lp-alt { background: var(--card); border-block: 1px solid var(--border); }
+.lp-head { text-align: center; }
+.lp-center { justify-content: center; }
+.lp-accent-text { color: var(--accent); font-weight: 600; }
+.lp-on-dark { color: var(--card); }
+.lp-on-dark-muted { color: var(--border); }
+.lp-on-dark-accent { color: var(--accent-light); font-weight: 600; }
+.lp-split { grid-template-columns: 1fr; align-items: center; gap: var(--space-8); }
+@media (min-width: 1024px) { .lp-split { grid-template-columns: repeat(2, 1fr); } }
+
+/* Hero */
+.lp-hero { position: relative; overflow: hidden; background: var(--primary-dark); }
+.lp-hero-img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: right center; }
+.lp-hero-shade { position: absolute; inset: 0; background: linear-gradient(to right, var(--primary-dark) 30%, transparent); opacity: 0.9; }
+.lp-hero-inner { position: relative; display: grid; gap: var(--space-8); align-items: end; }
+@media (min-width: 1024px) { .lp-hero-inner { grid-template-columns: 3fr 2fr; } }
+.lp-hero-text { max-width: 100%; }
+.lp-btn-ghost { background: transparent; color: var(--card); border-color: var(--border); }
+.lp-btn-ghost:hover { background: var(--primary); }
+.lp-example { color: var(--text); }
+.lp-big { font-size: 2em; color: var(--heading); }
+.lp-example-grid { grid-template-columns: repeat(2, 1fr); }
+
+/* Loan type cards */
+.lp-loan-card { display: flex; flex-direction: column; gap: var(--space-3); }
+.lp-loan-icon {
+  display: inline-flex; align-items: center; justify-content: center; flex: none;
+  width: calc(var(--space-8) + var(--space-2)); height: calc(var(--space-8) + var(--space-2));
+  border-radius: var(--radius-sm); background: var(--primary-light); color: var(--primary);
+}
+.lp-loan-icon svg { width: calc(var(--space-5) + var(--space-1)); height: calc(var(--space-5) + var(--space-1)); }
+.lp-card-foot { margin-top: auto; padding-top: var(--space-4); border-top: 1px solid var(--border); }
+.lp-grid-note { align-self: center; padding: var(--space-5); }
+
+/* Steps */
+.lp-steps { grid-template-columns: 1fr; }
+@media (min-width: 640px)  { .lp-steps { grid-template-columns: repeat(2, 1fr); } }
+@media (min-width: 1024px) { .lp-steps { grid-template-columns: repeat(4, 1fr); } }
+.lp-step-no { font-size: 1.4em; color: var(--primary); }
+.lp-list { list-style: none; }
+.lp-li { align-items: flex-start; flex-wrap: nowrap; gap: var(--space-4); }
+.lp-badge-no {
+  flex: none; display: inline-flex; align-items: center; justify-content: center;
+  width: calc(var(--space-8) + var(--space-4)); height: calc(var(--space-8) + var(--space-4));
+  border-radius: var(--radius-sm); background: var(--primary-light); color: var(--primary);
+}
+.lp-phone { justify-self: center; max-width: calc(var(--space-8) * 10); }
+.lp-phone img { margin-inline: auto; }
+
+/* Call to action */
+.lp-cta {
+  background: var(--primary-light); border: 1px solid var(--border); border-radius: var(--radius-lg);
+  padding: var(--space-8) var(--space-5); text-align: center;
+}
+
+/* Footer */
+.footer.lp-footer { background: var(--heading); color: var(--card); border-top: none; text-align: left; padding-block: var(--space-8); }
+.lp-footer h4 { color: var(--card); font-size: 1em; }
+.lp-footer a { color: var(--border); }
+.lp-footer-grid a { display: block; width: fit-content; }
+.lp-footer-grid { grid-template-columns: 1fr; gap: var(--space-8); }
+@media (min-width: 640px)  { .lp-footer-grid { grid-template-columns: repeat(2, 1fr); } }
+@media (min-width: 1024px) { .lp-footer-grid { grid-template-columns: 2fr 1fr 1fr 1.5fr; } }
+.lp-footer-bottom { margin-top: var(--space-8); padding-top: var(--space-5); border-top: 1px solid var(--text-muted); }

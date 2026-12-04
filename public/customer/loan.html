@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>My loan | Loan Management System</title>
+  <link rel="icon" type="image/svg+xml" href="/assets/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="/css/style.css">
+  <link rel="stylesheet" href="/css/customer.css">
+</head>
+<body data-page="loan">
+
+  <header class="cu-topbar">
+    <div class="container row row--between cu-topbar-inner">
+      <a class="cu-brand" href="/customer/dashboard.html">
+        <img class="cu-logo" src="/assets/credora-logo.png" alt="Credora">
+        <span>Customer portal</span>
+      </a>
+      <nav class="cu-nav" aria-label="Customer">
+        <a href="/customer/dashboard.html">Dashboard</a>
+        <a href="/customer/apply.html">Apply for loan</a>
+        <a href="/customer/loan.html" aria-current="page">My loan</a>
+      </nav>
+      <div class="row">
+        <span class="text-sm" id="customer-name"></span>
+        <button class="btn btn--outline btn--sm" type="button" id="logout-btn">Logout</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container section cu-main stack-lg">
+
+    <div class="row row--between" id="loan-head">
+      <div class="stack">
+        <h1 id="loan-title">My loan</h1>
+        <p class="text-muted" id="loan-reference"></p>
+      </div>
+      <div class="row" id="loan-badges"></div>
+    </div>
+
+    <div id="loan-content"></div>
+
+  </main>
+
+  <footer class="footer">
+    Standalone academic prototype. Not connected to any bank. No real money moves.
+  </footer>
+
+  <script src="/js/main.js" defer></script>
+  <script src="/js/customer.js" defer></script>
+</body>
+</html>
